@@ -1,0 +1,17 @@
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.exe
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.deps.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.runtimeconfig.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.runtimeconfig.dev.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\bin\Debug\net10.0\3NET.pdb
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.AssemblyInfoInputs.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.AssemblyInfo.cs
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.csproj.CoreCompileInputs.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.sourcelink.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\refint\3NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.pdb
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.genruntimeconfig.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\ref\3NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\3NET\3NET\obj\Debug\net10.0\3NET.csproj.Up2Date
