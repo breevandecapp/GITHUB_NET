@@ -1,0 +1,16 @@
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.exe
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.deps.json
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.runtimeconfig.json
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.runtimeconfig.dev.json
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.dll
+C:\Users\Валерій\Desktop\NET\1NET\1NET\bin\Debug\net10.0\1NET.pdb
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.AssemblyInfoInputs.cache
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.AssemblyInfo.cs
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.csproj.CoreCompileInputs.cache
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.dll
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\refint\1NET.dll
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.pdb
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.genruntimeconfig.cache
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\ref\1NET.dll
+C:\Users\Валерій\Desktop\NET\1NET\1NET\obj\Debug\net10.0\1NET.csproj.Up2Date
