@@ -1,0 +1,17 @@
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.AssemblyInfoInputs.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.AssemblyInfo.cs
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.csproj.CoreCompileInputs.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.sourcelink.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.exe
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.deps.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.runtimeconfig.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.runtimeconfig.dev.json
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\bin\Debug\net10.0\2NET.pdb
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\refint\2NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.pdb
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.genruntimeconfig.cache
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\ref\2NET.dll
+C:\Users\Валерій\Desktop\NET\GITHUB_NET\2NET\2NET\obj\Debug\net10.0\2NET.csproj.Up2Date
